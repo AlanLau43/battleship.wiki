@@ -1,0 +1,35 @@
+# 1. Team and Title Details
+
+## Game Title: Battleship
+Team Members:<br/>
+i) Tiong Wei Yuan(101214349)<br/>
+ii) Alan Lau Kai Lun(101215083)
+# 2. Overview of the Gameplay
+
+Battleship is a guessing type strategy game played by 2 players. Each player starts on a 10 x 10 blank grid and places their battleship. Each player has 5 ships, each ship occupies 2 to 5 squares. Each player shoots in turn and the objective of the game is to destroy all of the opponent player's ships.<br/><br/>
+Target platform: Personal Computer(PC)<br/><br/>
+Visual Style: Modern Ships and Realistic Sea<br/><br/>
+Audio Style: The audio that are used are to fit the context which are sea, ships and missile.<br/>
+# 3. Game Flow and Screen
+**Main Menu Screen**
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/Main_menu.jpg)
+
+**Game Mode Selection Screen**
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/Game_Mode.jpg)
+
+**Strategy Panel Screen**
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/stategy_panel.jpg)
+
+**Selecting attack target grid**
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/shotting.jpg)
+
+**If Shoot miss**
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/shoting2.jpg)
+
+**If Hit Opponent Ship**
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/shooting%203.jpg)
+
+**Highscore Screen**
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/highscore.jpg)
+
+Sources: (https://www.y8.com/games/battleship_war)
