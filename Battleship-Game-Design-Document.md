@@ -11,25 +11,25 @@ Target platform: Personal Computer(PC)<br/><br/>
 Visual Style: Modern Ships and Realistic Sea<br/><br/>
 Audio Style: The audio that are used are to fit the context which are sea, ships and missile.<br/>
 # 3. Game Flow and Screen
-__Main Menu Screen
+__Main Menu Screen__
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/Main_menu.jpg)
 
-__Game Mode Selection Screen
+__Game Mode Selection Screen__
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/Game_Mode.jpg)
 
-__Strategy Panel Screen
+__Strategy Panel Screen__
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/stategy_panel.jpg)
 
-__Selecting attack target grid
+__Selecting attack target grid__
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/shotting.jpg)
 
-__If Shoot miss
+__If Shoot miss__
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/shoting2.jpg)
 
-__If Hit Opponent Ship
+__If Hit Opponent Ship__
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/shooting%203.jpg)
 
-__Highscore Screen
+__Highscore Screen__
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/highscore.jpg)
 
 Sources: (https://www.y8.com/games/battleship_war)
