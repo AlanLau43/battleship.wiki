@@ -42,3 +42,21 @@ Sources: (https://www.y8.com/games/battleship_war)
 ## Home Page
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleShipImage2/homepage.png)
 This is the home page of the battleship war game which is simple and in the middle of the home page, there is a play button for player to start the game. There are also 2 buttons on the top right corner of the home page which for the player to check their ranking and mute the music of the game.
+<br>
+## Mode Selection Page
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleShipImage2/Game_Mode.png)
+This page provides 2 modes for user to select which are “Classic” and “Advanced”. If player wanted to return to the home page, player can click the “X” button on the top right corner of the page.
+<br>
+## Strategy Panel Page
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleShipImage2/Strategypanel.png)
+This page is for player to plan their strategy at the begin of the game.
+<br>
+## In-Game
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleShipImage2/Battle.png)
+The game interface after started.
+<br>
+## Ranking Board
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleShipImage2/ScoreBoard.png)
+This section is to show the high score of the game.
+<br>
+# 6. Assets
