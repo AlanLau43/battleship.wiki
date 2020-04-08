@@ -59,6 +59,11 @@ The game interface after started.
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleShipImage2/ScoreBoard.png)
 This section is to show the high score of the game.
 <br>
+
+# 5. Gameplay
+  In this game(battleship war), after player started the game, the player will first come to Mode Selection Page for them to choose difficulty. After the player selected the difficulty, they will be moved to strategy panel to plan their strategy. Then, after player done allocate their battleship, the game will start. The game will begin with the player turn and the player needed to guess the location of enemy battleship and shoot the location by select the grip. After one of the player shoot, it will be the opposite player turn until the game end. In the end, the game will end if one of the player end up destroyed all of the battleship of the opponent, the player that done destroy all of the battleship of the opponent will be the winner of the game. The player will receive a message which tell them whether they lose or win after the game and the player can choose to play again or back to Main Menu.<br>
+
+<br> 
 # 6. Assets
 ## Images:<br>
 -Main Menu Background image<br>
