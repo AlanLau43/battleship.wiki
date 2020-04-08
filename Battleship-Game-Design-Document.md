@@ -60,3 +60,22 @@ The game interface after started.
 This section is to show the high score of the game.
 <br>
 # 6. Assets
+## Images:<br>
+-Main Menu Background image<br>
+-Background Grips<br>
+-Help, Volume and Exit Icon<br>
+-Win and Lose Image<br>
+-Process Transition Image<br>
+-Loading Image<br>
+-Ship Image<br>
+
+## Sounds:
+-Main Menu Music<br>
+-Hover Button Sound Effect<br>
+-Selection Sound<br>
+-In-game Music<br>
+-Battleship Get Hit Sound<br>
+-Hit Miss Sound<br>
+-Win and Lose Sound<br>
+-Ship Explosion Sound<br>
+
