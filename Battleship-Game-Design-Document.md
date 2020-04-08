@@ -36,7 +36,9 @@ Sources: (https://www.y8.com/games/battleship_war)
 
 ## Screen Flow
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/ScreenFlow.png)
+<br>
 
 # 4. User Interface
 ## Home Page
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleShipImage2/homepage.png)
+This is the home page of the battleship war game which is simple and in the middle of the home page, there is a play button for player to start the game. There are also 2 buttons on the top right corner of the home page which for the player to check their ranking and mute the music of the game.
