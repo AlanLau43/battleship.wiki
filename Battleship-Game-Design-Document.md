@@ -36,3 +36,7 @@ Sources: (https://www.y8.com/games/battleship_war)
 
 ## Screen Flow
 ![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleshipImage/ScreenFlow.png)
+
+# 4. User Interface
+## Home Page
+![github-large](https://github.com/AlanLau43/battleship/blob/master/BattleShipImage2/homepage.png)
